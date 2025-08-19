@@ -24,6 +24,9 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#F5FCFF',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 16,
   },
 });
 
